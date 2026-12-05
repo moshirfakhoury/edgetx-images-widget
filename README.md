@@ -1,12 +1,4 @@
-Checkout my other widgets:
-
-https://github.com/moshirfakhoury/edgetx-preflighttest-widget
-
-https://github.com/moshirfakhoury/edgetx-flightdash-widget
-
-https://github.com/moshirfakhoury/edgetx-postflight-widget
-
-https://github.com/moshirfakhoury/edgetx-servicechecklist-widget
+**Now TX16S MK3 Version Available**
 
 Overview
 
